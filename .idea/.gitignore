@@ -8,3 +8,15 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+# IntelliJ
+.idea/
+
+# Build output
+out/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
